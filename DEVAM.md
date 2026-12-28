@@ -14,7 +14,7 @@
 ## Kararlar
 - Tasarım: siyah hangar ekranı (HANGAR, KARŞILAŞTIR, 3B İNCELE, SÜRÜŞE GEÇ)
 - Sokakta insan yok, gece 02:00 gibi boş. Hava yavaş yavaş kararır. Bulutlar 3B, resim değil.
-- Sürücü her zaman tam ekipmanlı, yüzü görünmez. Karakter ekranında kask, forma, gözlük, eldiven seçilir.
+- Tek karakter var (beyaz forma, siyah kol, kırmızı-beyaz kask). Her zaman tam ekipmanlı, yüzü görünmez. Karakter ekranında kask, forma, gözlük, eldiven seçilir.
 - 1 TL = 1 Avgeek Coin, başlangıç 30.000. Gerçek parayla yüklenemez, her yerde yazar. Marka adı yok.
 - Hesap ve coin sistemini avgeek.com.tr/Game tarafında Gemini ekler, oyun ona uyar. Hesap açmak şart. Her değişiklik anında kaydedilir.
 - Joystick aşağı + fren = durma/stoppie, joystick kendine = ön kaldırma. Bilgisayarda WASD ve yön tuşları, hepsi değiştirilebilir.
