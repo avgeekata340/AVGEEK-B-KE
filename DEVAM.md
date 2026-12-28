@@ -20,3 +20,7 @@
 - Joystick aşağı + fren = durma/stoppie, joystick kendine = ön kaldırma. Bilgisayarda WASD ve yön tuşları, hepsi değiştirilebilir.
 - Kaza: bisiklet zarar görmez, hangarda yeniden doğulur. Kask ve eldiven varsa drop parası yine gelir.
 - Kullanıcı modellerin Blender ile yapılmasını istiyor.
+
+## Kullanıcının grafik listesi (hepsi olacak)
+PBR (boya, karbon, lastik), normal map asfalt, 23.000 ağaç instancing, hacimli bulut, gölge haritası, küresel aydınlatma (GI),
+yağmur, ekran uzayı yansıma (SSR), lastikten kalkan su parçacıkları, bloom. Birinci ve üçüncü şahıs bakış, hızlanınca ayakta pedal.
